@@ -3,7 +3,7 @@
 // (aparece no painel do AdSense, começa com "ca-pub-").
 // Depois troque os números data-slot="1111111111" e "2222222222" no index.html
 // pelos IDs dos blocos de anúncio que você criar no painel.
-var ADSENSE_ID = ""; // exemplo: "ca-pub-1234567890123456"
+var ADSENSE_ID = "ca-pub-1279084247689849"; // exemplo: "ca-pub-1234567890123456"
 
 (function () {
   var espacos = document.querySelectorAll('.anuncio');
@@ -12,11 +12,7 @@ var ADSENSE_ID = ""; // exemplo: "ca-pub-1234567890123456"
     espacos.forEach(function (el) { el.classList.add('vazio'); });
     return;
   }
-  var s = document.createElement('script');
-  s.async = true;
-  s.crossOrigin = 'anonymous';
-  s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_ID;
-  document.head.appendChild(s);
+  // O script do AdSense já está no <head> das páginas.
   espacos.forEach(function (el) {
     var ins = document.createElement('ins');
     ins.className = 'adsbygoogle';
