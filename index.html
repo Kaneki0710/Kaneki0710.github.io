@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orion · Assistente de voz para Windows</title>
+  <meta name="description" content="Orion é um assistente de voz para Windows em português. Diga “Hey Orion” e ele controla o PC, arquivos, agenda e mais. Grátis.">
+  <meta property="og:title" content="Orion · Assistente de voz para Windows">
+  <meta property="og:description" content="Diga “Hey Orion” e ele faz o que você pedir no seu PC. Em português e grátis.">
+  <meta property="og:image" content="img/visuais.png">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <!-- Anúncios: preencha o seu ID do AdSense em anuncios.js -->
+  <script src="anuncios.js" defer></script>
+</head>
+<body>
+  <div class="ceu" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a class="marca" href="./"><span class="ponto"></span>Orion</a>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#instalar">Instalar</a>
+      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg class="constelacao" viewBox="0 0 220 260" aria-hidden="true">
+        <g class="linhas">
+          <path d="M40 30 L70 95 L110 120 L150 95 L185 40"/>
+          <path d="M70 95 L95 150 L110 120 L125 150 L150 95"/>
+          <path d="M95 150 L60 235 M125 150 L170 230"/>
+        </g>
+        <g class="estrelas">
+          <circle cx="40" cy="30" r="3.2" class="quente"/>
+          <circle cx="185" cy="40" r="2.6"/>
+          <circle cx="70" cy="95" r="1.8"/>
+          <circle cx="150" cy="95" r="1.8"/>
+          <circle cx="110" cy="120" r="2.2"/>
+          <circle cx="95" cy="150" r="2.4"/>
+          <circle cx="125" cy="150" r="2.4"/>
+          <circle cx="60" cy="235" r="2.8"/>
+          <circle cx="170" cy="230" r="3.2" class="fria"/>
+        </g>
+      </svg>
+
+      <p class="selo">Grátis · Windows 10 e 11 · Em português</p>
+      <h1>Diga <em>“Hey Orion”</em>.<br>Ele cuida do resto.</h1>
+      <p class="sub">Um assistente de voz para o seu PC. Abre programas, organiza arquivos, marca compromissos, responde perguntas e ajuda a programar, tudo falando.</p>
+
+      <div class="acoes">
+        <a id="baixar" class="botao" href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases/download/v1.0.1/Instalar-Orion-AI-Assistant-v1.0.1.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+          Baixar para Windows
+        </a>
+        <p class="info"><span id="versao">v1.0.1</span> · <span id="tamanho">2,6 MB</span> · <a href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases" target="_blank" rel="noopener">outras versões</a></p>
+      </div>
+
+      <figure class="demo">
+        <img src="img/orion_demo.gif" width="379" height="272" alt="O Orion ouvindo, pensando e respondendo com legenda">
+      </figure>
+    </section>
+
+    <section id="recursos" class="recursos">
+      <h2>O que ele faz</h2>
+      <div class="grade">
+        <article><h3>Conversa de verdade</h3><p>Responde falando, pesquisa na internet o que é atual e lembra do que você contou.</p></article>
+        <article><h3>Dia a dia</h3><p>Agenda, lembretes, listas, clima, notícias e um resumo no “bom dia”.</p></article>
+        <article><h3>Controla o Windows</h3><p>Abre programas, troca janelas de monitor, ajusta brilho, tema, volume e música.</p></article>
+        <article><h3>Arquivos e código</h3><p>Acha, organiza e resume arquivos. Escreve código, roda e corrige o erro.</p></article>
+        <article><h3>Barra própria</h3><p>Barra de tarefas e dock com menu Iniciar, painel rápido e calendário.</p></article>
+        <article><h3>Plugins</h3><p>Uma loja de plugins para adicionar temas, ferramentas e comandos novos.</p></article>
+      </div>
+    </section>
+
+    <!-- Anúncio 1 de 2 -->
+    <div class="anuncio" data-slot="1111111111"></div>
+
+    <section class="visuais">
+      <h2>Dois visuais</h2>
+      <p>A <strong>Galáxia</strong> gira e pulsa no ritmo da voz. O <strong>Leve</strong> é um orb discreto que gasta o mínimo do PC.</p>
+      <img src="img/visuais.png" width="900" height="340" loading="lazy" alt="Visual Galáxia e visual Leve lado a lado">
+    </section>
+
+    <section id="instalar" class="instalar">
+      <h2>Como instalar</h2>
+      <ol>
+        <li><span>1</span><div><strong>Baixe e abra o instalador.</strong> Se faltar Python, ele oferece instalar.</div></li>
+        <li><span>2</span><div><strong>Cole sua chave grátis do Groq.</strong> Pegue em <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a> e escolha o visual e os sons.</div></li>
+        <li><span>3</span><div><strong>Diga “Hey Orion”.</strong> Pronto.</div></li>
+      </ol>
+      <p class="nota">Apareceu “O Windows protegeu o computador”? Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. Isso acontece porque o instalador não tem assinatura digital paga.</p>
+      <a class="botao secundario" href="#" data-baixar>Baixar o Orion</a>
+    </section>
+
+    <!-- Anúncio 2 de 2 -->
+    <div class="anuncio" data-slot="2222222222"></div>
+  </main>
+
+  <footer class="rodape">
+    <p>Orion é um projeto independente e de código aberto.</p>
+    <p>
+      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant" target="_blank" rel="noopener">Código no GitHub</a> ·
+      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Novidades</a> ·
+      <a href="privacidade.html">Privacidade</a>
+    </p>
+  </footer>
+
+  <script>
+    // Sempre aponta para a versão mais nova publicada no GitHub.
+    (function () {
+      var botoes = [document.getElementById('baixar')].concat([].slice.call(document.querySelectorAll('[data-baixar]')));
+      function aplicar(url) { botoes.forEach(function (b) { b.href = url; }); }
+      aplicar(botoes[0].href);
+      fetch('https://api.github.com/repos/Kaneki0710/Orion-AI-Assistant/releases/latest')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (rel) {
+          if (!rel) return;
+          var exe = (rel.assets || []).filter(function (a) { return /\.exe$/i.test(a.name); })[0];
+          if (!exe) return;
+          aplicar(exe.browser_download_url);
+          document.getElementById('versao').textContent = rel.tag_name;
+          document.getElementById('tamanho').textContent = (exe.size / 1048576).toFixed(1).replace('.', ',') + ' MB';
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
