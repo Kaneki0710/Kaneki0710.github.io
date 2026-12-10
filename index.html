@@ -4,97 +4,181 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Orion · Assistente de voz para Windows</title>
-  <meta name="description" content="Orion é um assistente de voz para Windows em português. Diga “Hey Orion” e ele controla o PC, arquivos, agenda e mais. Grátis.">
+  <meta name="description" content="Orion é um assistente de voz grátis para Windows, em português. Diga “Hey Orion” e ele abre programas, marca compromissos e cuida do PC. Vem com barra de tarefas, menu Iniciar e visualizador próprios.">
   <meta property="og:title" content="Orion · Assistente de voz para Windows">
   <meta property="og:description" content="Diga “Hey Orion” e ele faz o que você pedir no seu PC. Em português e grátis.">
-  <meta property="og:image" content="img/visuais.png">
-  <meta name="theme-color" content="#0b0f17">
+  <meta property="og:image" content="https://kaneki0710.github.io/img/barra-dock.webp">
+  <meta name="theme-color" content="#0f1830">
   <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap">
   <link rel="stylesheet" href="style.css">
-  <!-- Anúncios: preencha o seu ID do AdSense em anuncios.js -->
   <script src="anuncios.js" defer></script>
+  <script src="site.js" defer></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1279084247689849" crossorigin="anonymous"></script>
 </head>
 <body>
-  <div class="ceu" aria-hidden="true"></div>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="topo">
-    <a class="marca" href="./"><span class="ponto"></span>Orion</a>
-    <nav>
-      <a href="#recursos">Recursos</a>
+    <a class="marca" href="./"><span class="estrela" aria-hidden="true"></span>Orion</a>
+    <nav aria-label="Seções">
+      <a href="#barra">Barra</a>
+      <a href="#configuracoes">Configurações</a>
       <a href="#instalar">Instalar</a>
       <a href="https://github.com/Kaneki0710/Orion-AI-Assistant" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <svg class="constelacao" viewBox="0 0 220 260" aria-hidden="true">
-        <g class="linhas">
-          <path d="M40 30 L70 95 L110 120 L150 95 L185 40"/>
-          <path d="M70 95 L95 150 L110 120 L125 150 L150 95"/>
-          <path d="M95 150 L60 235 M125 150 L170 230"/>
-        </g>
-        <g class="estrelas">
-          <circle cx="40" cy="30" r="3.2" class="quente"/>
-          <circle cx="185" cy="40" r="2.6"/>
-          <circle cx="70" cy="95" r="1.8"/>
-          <circle cx="150" cy="95" r="1.8"/>
-          <circle cx="110" cy="120" r="2.2"/>
-          <circle cx="95" cy="150" r="2.4"/>
-          <circle cx="125" cy="150" r="2.4"/>
-          <circle cx="60" cy="235" r="2.8"/>
-          <circle cx="170" cy="230" r="3.2" class="fria"/>
-        </g>
-      </svg>
-
-      <p class="selo">Grátis · Windows 10 e 11 · Em português</p>
-      <h1>Diga <em>“Hey Orion”</em>.<br>Ele cuida do resto.</h1>
-      <p class="sub">Um assistente de voz para o seu PC. Abre programas, organiza arquivos, marca compromissos, responde perguntas e ajuda a programar, tudo falando.</p>
-
-      <div class="acoes">
-        <a id="baixar" class="botao" href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases/download/v1.0.1/Instalar-Orion-AI-Assistant-v1.0.1.exe">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-          Baixar para Windows
-        </a>
-        <p class="info"><span id="versao">v1.0.1</span> · <span id="tamanho">2,6 MB</span> · <a href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases" target="_blank" rel="noopener">outras versões</a></p>
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="abertura-texto">
+        <h1>Fale com o seu PC.</h1>
+        <p class="sub">O Orion é um assistente de voz para Windows que entende português. Diga “Hey Orion” e peça: ele abre programas, marca compromissos, responde perguntas e mexe no sistema por você. É grátis e o código é aberto.</p>
+        <div class="acoes">
+          <a id="baixar" class="botao" href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+            Baixar para Windows
+          </a>
+          <p class="info">Windows 10 e 11, <span id="versao">versão mais nova</span><span id="tamanho"></span></p>
+        </div>
       </div>
 
-      <figure class="demo">
-        <img src="img/orion_demo.gif" width="379" height="272" alt="O Orion ouvindo, pensando e respondendo com legenda">
-      </figure>
+      <div class="falar">
+        <div class="orb">
+          <video class="orb-video" src="img/orb.mp4" poster="img/orb.webp" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+        </div>
+        <div class="legenda" aria-live="polite">
+          <p class="voce" id="voce">Hey Orion, abre o Spotify.</p>
+          <p class="ele" id="ele">Abrindo o Spotify.</p>
+        </div>
+        <div class="frases" role="group" aria-label="Exemplos do que dizer">
+          <button type="button" data-i="0" aria-pressed="true">Abrir um app</button>
+          <button type="button" data-i="1" aria-pressed="false">Compromisso</button>
+          <button type="button" data-i="2" aria-pressed="false">Lembrete</button>
+          <button type="button" data-i="3" aria-pressed="false">Mexer no PC</button>
+          <button type="button" data-i="4" aria-pressed="false">Pergunta</button>
+        </div>
+      </div>
     </section>
 
-    <section id="recursos" class="recursos">
-      <h2>O que ele faz</h2>
-      <div class="grade">
-        <article><h3>Conversa de verdade</h3><p>Responde falando, pesquisa na internet o que é atual e lembra do que você contou.</p></article>
-        <article><h3>Dia a dia</h3><p>Agenda, lembretes, listas, clima, notícias e um resumo no “bom dia”.</p></article>
-        <article><h3>Controla o Windows</h3><p>Abre programas, troca janelas de monitor, ajusta brilho, tema, volume e música.</p></article>
-        <article><h3>Arquivos e código</h3><p>Acha, organiza e resume arquivos. Escreve código, roda e corrige o erro.</p></article>
-        <article><h3>Barra própria</h3><p>Barra de tarefas e dock com menu Iniciar, painel rápido e calendário.</p></article>
-        <article><h3>Plugins</h3><p>Uma loja de plugins para adicionar temas, ferramentas e comandos novos.</p></article>
+    <section id="barra" class="barra">
+      <div class="cabeca">
+        <h2>Uma barra de tarefas, sete jeitos.</h2>
+        <p>O Orion troca a barra do Windows por uma própria, mais leve, com menu Iniciar, bandeja e calendário. Cada estrela de Órion é um estilo: clique para ver a área de trabalho de verdade com ele.</p>
+      </div>
+
+      <div class="palco">
+        <figure class="tela">
+          <img id="tela-img" src="img/barra-dock.webp" width="1600" height="900" alt="Área de trabalho com a barra no estilo Dock">
+          <video id="tela-video" class="escondido" src="img/estilos.mp4" muted loop playsinline preload="none" aria-label="A barra trocando entre os sete estilos"></video>
+          <div class="lupa" id="lupa" aria-hidden="true"></div>
+        </figure>
+
+        <div class="ceu-estilos">
+          <svg class="orion" viewBox="0 0 300 390" role="radiogroup" aria-label="Estilos da barra">
+            <g class="linhas" aria-hidden="true">
+              <path d="M70 52 L118 168 L150 180 L182 192 L232 72 M118 168 L82 330 M182 192 L232 318"/>
+            </g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="Windows 10" data-estilo="win10" transform="translate(70 52)"><circle r="18" class="alvo"/><circle r="6.5" class="brilho"/><text y="-20" text-anchor="middle">Windows 10</text></g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="Windows 11" data-estilo="win11" transform="translate(232 72)"><circle r="18" class="alvo"/><circle r="5" class="brilho"/><text y="-20" text-anchor="middle">Windows 11</text></g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="Clássico" data-estilo="classico" transform="translate(118 168)"><circle r="18" class="alvo"/><circle r="4" class="brilho"/><text x="-16" y="5" text-anchor="end">Clássico</text></g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="KDE" data-estilo="kde" transform="translate(150 180)"><circle r="18" class="alvo"/><circle r="4.4" class="brilho"/><text y="34" text-anchor="middle">KDE</text></g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="GNOME" data-estilo="gnome" transform="translate(182 192)"><circle r="18" class="alvo"/><circle r="4" class="brilho"/><text x="16" y="5" text-anchor="start">GNOME</text></g>
+            <g class="astro" role="radio" tabindex="0" aria-checked="true" aria-label="Dock" data-estilo="dock" transform="translate(82 330)"><circle r="18" class="alvo"/><circle r="5" class="brilho"/><text y="36" text-anchor="middle">Dock</text></g>
+            <g class="astro" role="radio" tabindex="-1" aria-checked="false" aria-label="Minimal" data-estilo="minimal" transform="translate(232 318)"><circle r="18" class="alvo"/><circle r="6" class="brilho"/><text y="38" text-anchor="middle">Minimal</text></g>
+          </svg>
+          <div class="sobre-estilo" aria-live="polite">
+            <h3 id="estilo-nome">Dock</h3>
+            <p id="estilo-desc">Os apps ficam num dock no meio da tela, que cresce quando o mouse passa, e uma barra fina em cima mostra o relógio e o sistema.</p>
+          </div>
+          <button type="button" class="ver-video" id="ver-video" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span>Ver trocando ao vivo</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="iniciar">
+      <div class="cabeca">
+        <h2>Menu Iniciar no formato que você gosta.</h2>
+        <p>Grade de apps, lista com fixados ou blocos: o menu muda de formato sem mexer na barra. A pesquisa acha apps, configurações e também busca na internet.</p>
+      </div>
+      <div class="abas" role="tablist" aria-label="Formatos do menu Iniciar">
+        <button role="tab" id="aba-gnome" aria-controls="painel-iniciar" aria-selected="true" data-img="img/iniciar-gnome.webp" data-w="1600" data-h="900" data-alt="Menu Iniciar em grade de apps, estilo GNOME">Grade</button>
+        <button role="tab" id="aba-win11" aria-controls="painel-iniciar" aria-selected="false" tabindex="-1" data-img="img/iniciar-win11.webp" data-w="800" data-h="860" data-alt="Menu Iniciar no formato do Windows 11">Windows 11</button>
+        <button role="tab" id="aba-win10" aria-controls="painel-iniciar" aria-selected="false" tabindex="-1" data-img="img/iniciar-win10.webp" data-w="900" data-h="785" data-alt="Menu Iniciar no formato do Windows 10, com blocos">Windows 10</button>
+      </div>
+      <div class="iniciar-grade">
+        <figure id="painel-iniciar" role="tabpanel" aria-labelledby="aba-gnome" class="moldura">
+          <img src="img/iniciar-gnome.webp" width="1600" height="900" loading="lazy" alt="Menu Iniciar em grade de apps, estilo GNOME">
+        </figure>
+        <figure class="rapido">
+          <img class="moldura" src="img/painel.webp" width="740" height="520" loading="lazy" alt="Painel rápido com Wi-Fi, microfone, luz noturna, economia, Orion, captura e volume">
+          <figcaption>
+            <h3>Painel rápido</h3>
+            <p>Clique no Wi-Fi da barra para trocar de rede e ligar o Bluetooth, o microfone, a luz noturna e a economia de bateria. O volume fica ali também.</p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- Anúncio 1 de 2 -->
     <div class="anuncio" data-slot="1111111111"></div>
 
-    <section class="visuais">
-      <h2>Dois visuais</h2>
-      <p>A <strong>Galáxia</strong> gira e pulsa no ritmo da voz. O <strong>Leve</strong> é um orb discreto que gasta o mínimo do PC.</p>
-      <img src="img/visuais.png" width="900" height="340" loading="lazy" alt="Visual Galáxia e visual Leve lado a lado">
+    <section id="configuracoes" class="config">
+      <div class="cabeca">
+        <h2>Configurações com cara de Windows 11.</h2>
+        <p>Tudo do Orion fica numa janela só, com busca. Escolha o estilo da barra pelas miniaturas, ligue plugins e troque o tema.</p>
+      </div>
+      <div class="config-grade">
+        <div class="moldura janela">
+          <video id="cfg-video" src="img/configuracoes.mp4" poster="img/cfg-estilo.webp" muted loop playsinline preload="none" width="960" height="668" aria-label="Navegando pelas Configurações do Orion"></video>
+        </div>
+        <ul class="config-lista">
+          <li><h3>Estilo da barra e do Iniciar</h3><p>Uma miniatura de cada estilo. Clicou, a barra muda na hora.</p></li>
+          <li><h3>Plugins e loja</h3><p>Instale da loja e ligue ou desligue quando quiser. Os verificados vêm marcados.</p></li>
+          <li><h3>Temas</h3><p>Catppuccin Mocha, GitHub Escuro, Hyperglass e outros trocam as cores da barra e das janelas.</p></li>
+          <li><h3>Voz, escuta e aparência</h3><p>A voz que ele usa, a sensibilidade do microfone e o visual do orb.</p></li>
+        </ul>
+      </div>
+      <figure class="plugins moldura">
+        <img src="img/cfg-plugins.webp" width="1200" height="834" loading="lazy" alt="Página de plugins com Dock Tools, Monitor do sistema, Orion Viewer e temas instalados">
+      </figure>
+    </section>
+
+    <section class="dupla">
+      <article class="viewer">
+        <h2>Orion Viewer</h2>
+        <p>Um visualizador próprio para fotos, GIFs, vídeos, músicas, textos, código, planilhas e PDF. Abre rápido, passa de um arquivo para o outro com as setas e aparece no “Abrir com” do Windows.</p>
+        <figure class="moldura">
+          <img src="img/viewer.webp" width="1280" height="780" loading="lazy" alt="Orion Viewer mostrando uma foto, com a barra de ferramentas no topo">
+        </figure>
+      </article>
+      <article class="agenda">
+        <h2>Agenda falada</h2>
+        <p>Marque, mude e consulte compromissos falando. Ele avisa na hora e não anota o mesmo compromisso duas vezes.</p>
+        <ol class="dia" aria-label="Exemplo de agenda do dia">
+          <li><time>09:00</time><span>Reunião da equipe</span></li>
+          <li><time>12:30</time><span>Almoço com a Ana</span></li>
+          <li class="novo"><time>15:00</time><span>Dentista</span></li>
+          <li><time>19:00</time><span>Academia</span></li>
+        </ol>
+        <p class="dica">“Hey Orion, marca dentista hoje às três da tarde.”</p>
+      </article>
     </section>
 
     <section id="instalar" class="instalar">
-      <h2>Como instalar</h2>
-      <ol>
-        <li><span>1</span><div><strong>Baixe e abra o instalador.</strong> Se faltar Python, ele oferece instalar.</div></li>
-        <li><span>2</span><div><strong>Cole sua chave grátis do Groq.</strong> Pegue em <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a> e escolha o visual e os sons.</div></li>
-        <li><span>3</span><div><strong>Diga “Hey Orion”.</strong> Pronto.</div></li>
+      <h2>Instalar leva uns dois minutos.</h2>
+      <ol class="passos">
+        <li><div><strong>Baixe e abra o instalador.</strong> Se faltar Python no PC, ele oferece instalar.</div></li>
+        <li><div><strong>Cole sua chave grátis do Groq.</strong> Pegue em <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>. Depois escolha o visual e os sons.</div></li>
+        <li><div><strong>Diga “Hey Orion”.</strong> Ele já está ouvindo.</div></li>
       </ol>
-      <p class="nota">Apareceu “O Windows protegeu o computador”? Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. Isso acontece porque o instalador não tem assinatura digital paga.</p>
-      <a class="botao secundario" href="#" data-baixar>Baixar o Orion</a>
+      <p class="nota">Se aparecer “O Windows protegeu o computador”, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. O aviso aparece porque o instalador não tem uma assinatura digital paga.</p>
+      <a class="botao" href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases/latest" data-baixar>Baixar o Orion</a>
     </section>
 
     <!-- Anúncio 2 de 2 -->
@@ -103,31 +187,11 @@
 
   <footer class="rodape">
     <p>Orion é um projeto independente e de código aberto.</p>
-    <p>
-      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant" target="_blank" rel="noopener">Código no GitHub</a> ·
-      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Novidades</a> ·
+    <p class="links">
+      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant" target="_blank" rel="noopener">Código no GitHub</a>
+      <a href="https://github.com/Kaneki0710/Orion-AI-Assistant/releases" target="_blank" rel="noopener">Todas as versões</a>
       <a href="privacidade.html">Privacidade</a>
     </p>
   </footer>
-
-  <script>
-    // Sempre aponta para a versão mais nova publicada no GitHub.
-    (function () {
-      var botoes = [document.getElementById('baixar')].concat([].slice.call(document.querySelectorAll('[data-baixar]')));
-      function aplicar(url) { botoes.forEach(function (b) { b.href = url; }); }
-      aplicar(botoes[0].href);
-      fetch('https://api.github.com/repos/Kaneki0710/Orion-AI-Assistant/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (rel) {
-          if (!rel) return;
-          var exe = (rel.assets || []).filter(function (a) { return /\.exe$/i.test(a.name); })[0];
-          if (!exe) return;
-          aplicar(exe.browser_download_url);
-          document.getElementById('versao').textContent = rel.tag_name;
-          document.getElementById('tamanho').textContent = (exe.size / 1048576).toFixed(1).replace('.', ',') + ' MB';
-        })
-        .catch(function () {});
-    })();
-  </script>
 </body>
 </html>
